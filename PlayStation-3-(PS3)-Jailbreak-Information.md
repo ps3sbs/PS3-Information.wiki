@@ -47,5 +47,5 @@ Model Numbers of PS3 Super Slim
 these models are not able to be jailbroken 
 (4.83 version PS3 also not able to be jailbroken)
 
-Summary: - I hope guys this article is helpful for you and you get some information about [PS3 jailbreak](https://www.downloadtopbestps3games.com/ps3-jailbreak-iso-pkg/) and its history.
+Summary: - I hope guys this article is helpful for you and you get some information about [PS3 Games Download](https://www.dtbps3games.com/ps3-jailbreak-iso-pkg/) and its history.
 
